@@ -1,0 +1,10 @@
+horizon,block_months,blocks_in_sample,mae_difference,low_2.5,high_97.5,reading
+1,6,85.0000,-1.7742,-3.4644,-0.1955,interval
+1,12,42.5000,-1.7742,-4.0963,0.1535,interval
+1,18,28.3000,-1.7742,-4.4247,0.3548,interval
+5,30,15.4000,-0.5505,-2.3131,1.4877,interval
+5,60,7.7000,-0.5505,-2.7556,1.8325,descriptive only: too few blocks
+5,90,5.1000,-0.5505,-2.7918,1.8372,descriptive only: too few blocks
+10,60,6.7000,-1.1292,-3.1850,0.5838,descriptive only: too few blocks
+10,120,3.4000,-1.1292,-2.9566,0.2272,descriptive only: too few blocks
+10,180,2.2000,-1.1292,-2.7550,-0.4145,descriptive only: too few blocks

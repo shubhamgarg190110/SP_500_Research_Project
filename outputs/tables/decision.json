@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "full sample": false,
+    "both eras": false,
+    "both inflation groups": false,
+    "at least 90% of non-overlapping schedules": false
+  },
+  "verdict": "CAPE did not beat the benchmark"
+}

@@ -1,0 +1,4 @@
+horizon,schedules,fewest_periods,most_periods,lowest_difference,median_difference,highest_difference,share_favoring_cape
+1,12,42,43,-2.8203,-1.7248,-0.8768,0.0000
+5,60,7,8,-2.2961,-0.5675,0.6764,0.2500
+10,120,3,4,-4.3926,-1.2475,2.5505,0.2250

@@ -49,8 +49,10 @@ def timeline(scored, cases, folder):
     ax.set_ylim(low - 2.5, high + 2.5)
     for _, c in cases.iterrows():
         ax.axvline(c["start"], color=MUTED, linewidth=1, linestyle=":")
-        ax.annotate(f"{c['case'].capitalize()}\n{c['start']:%b %Y}", (c["start"], high + 2.5),
-                    xytext=(5, -2), textcoords="offset points", va="top", fontsize=9, color=MUTED)
+        ax.annotate(f"{c['case'].replace('largest', 'Largest')}\n{c['start']:%b %Y}", (c["start"], high + 2.5),
+                    xytext=(5 if c["start"] == cases["start"].max() else -5, -2), textcoords="offset points",
+                    ha="left" if c["start"] == cases["start"].max() else "right",
+                    va="top", fontsize=9, color=MUTED)
     ax.axhline(0, color=AXIS, linewidth=1)
     ax.set(title="Ten-year forecasts against what happened", xlabel="Forecast start month",
            ylabel="Real total return, next 10 years (% per year)")

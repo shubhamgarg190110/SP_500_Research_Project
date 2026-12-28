@@ -19,7 +19,8 @@ DATES = ["start", "end", "train_first_start", "train_last_start", "train_last_en
 
 def write(frame, name):
     frame.to_csv(TABLES / f"{name}.csv", index=False, float_format="%.4f")
-    print(f"\n== {name}\n{frame.round(3).to_string(index=False)}")
+    print(f"\n== {name}")
+    print(frame.to_string(index=False, float_format="{:.3f}".format))
 
 
 def by_horizon(scored, func):
