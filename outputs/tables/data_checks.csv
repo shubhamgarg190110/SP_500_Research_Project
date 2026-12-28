@@ -1,0 +1,9 @@
+check,value
+Usable months,1830
+First month with CAPE,1881-01-01
+Last usable month,2023-06-01
+"Largest gap, recomputed vs supplied CAPE (%)",0.089
+Summer cleaned rows matched,1709
+Largest summer vs raw price difference,0.0
+"Real total return, whole period (% per year)",6.9
+"Real price-only return, whole period (% per year)",2.45

@@ -1,0 +1,7 @@
+column,units,first,last,valid_months,missing_months,min,max
+price,"index points, monthly average of daily closes",1871-01-01,2026-05-01,1865,0,2.7300,7412.5500
+dividend,"index points, annual rate",1871-01-01,2023-06-01,1830,35,0.1800,68.7100
+earnings,"index points, annual rate",1871-01-01,2023-06-01,1830,35,0.1600,197.9100
+cpi,index level,1871-01-01,2023-09-01,1833,32,6.2800,306.1300
+long_rate,percent per year,1871-01-01,2023-09-01,1833,32,0.6200,15.3200
+cape,ratio,1881-01-01,2023-09-01,1713,152,4.7800,44.2000
